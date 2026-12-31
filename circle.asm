@@ -41,11 +41,11 @@ section .data
 	v db ' ' ; space char
 
 
-	r2 equ 2304 ; #define r2 2304
-	finy equ 49 
-	finx equ 99
-	centery equ 24
-	centerx equ 48
+	r2 equ 841 ; #define r2 2304
+	finy equ 29 
+	finx equ 59
+	centery equ 14
+	centerx equ 29
 
 section .text
 

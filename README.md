@@ -40,6 +40,82 @@ The goal is to master assembly and be able to debug and write code using it, and
 - Printing signed and unsigned integers
 - Using `call` and `ret`
 
+#### Donut Quest
+
+**Goal:** To build own mathematical engine in x86-64 Assembly, then use it to render a rotating 3D donut directly in the terminal.
+
+##### 1. Mathematical Engine
+
+###### 1.1. Fundamental Operations
+
+- [x] Print negative numbers.
+- [ ] Implement binary float representation (sign, mantissa, exponent).
+- [ ] Print float numbers.
+- [ ] Implement integer-to-floating-point conversion.
+- [ ] Implement float-to-integer conversion.
+- [ ] Implement float addition.
+- [ ] Implement float subtraction.
+- [ ] Implement float multiplication.
+- [ ] Implement floating division.
+- [ ] Implement rounding.
+- [ ] Handle division by zero and special values.
+
+###### 1.2. Mathematical Functions
+
+- [ ] Implement absolute value.
+- [ ] Implement integer exponentiation.
+- [ ] Implement factorial.
+- [ ] Implement degrees-to-radians conversion.
+- [ ] Implement `sin(x)` using a Taylor series.
+- [ ] Implement `cos(x)` using a Taylor series.
+- [ ] Implement `tan(x)`.
+- [ ] Test.
+
+##### 2. Rendering Engine
+
+###### 2.1. 2D Rendering
+
+- [x] Draw a perfect circle.
+- [ ] Implement a frame buffer.
+- [ ] Draw points and lines.
+
+###### 2.2. 3D Rendering
+
+- [ ] Define the torus geometry.
+- [ ] Rotate the circle around an axis.
+- [ ] Apply a second rotation to tilt the torus.
+- [ ] Calculate 3D coordinates.
+- [ ] Implement perspective projection.
+- [ ] Implement a depth buffer.
+- [ ] Implement directional lighting.
+- [ ] Map brightness to ASCII characters.
+- [ ] Render the complete frame into a buffer.
+
+###### 2.3. Animation
+
+- [ ] Implement the animation loop.
+- [ ] Increment rotation angles every frame.
+- [ ] Return the cursor home using `ESC[H`.
+- [ ] Implement a frame delay.
+- [ ] Control animation speed.
+- [ ] Prevent unnecessary terminal flickering.
+
+###### 2.4. Interactive Controls
+
+- [ ] Read keyboard input without waiting for Enter.
+- [ ] Implement non-blocking input.
+- [ ] Arrow keys or WASD change rotation direction.
+- [ ] Adjust rotation speed.
+- [ ] Space pauses/resumes animation.
+- [ ] `q` quits.
+- [ ] Restore terminal settings on exit.
+
+---
+
+**Final Milestone:** A fully animated, interactive 3D ASCII donut running in the Linux terminal, powered entirely by my own mathematical engine.
+
+**Technologies:** x86-64 Assembly · NASM · Linux
+
 
 ## Resources :
 ### BOOKS :

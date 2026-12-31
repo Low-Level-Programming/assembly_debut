@@ -2,7 +2,7 @@ section .data
 	nb_digits db 0
 
 section .text
-
+	
    	; Entry point for printing a signed integer.
    	; The number to print must be stored in 'AX' before calling this label.
    	; Supports signed integers in the range [-255, 255].	

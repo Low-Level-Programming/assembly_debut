@@ -49,16 +49,7 @@ The goal is to master assembly and be able to debug and write code using it, and
 ###### 1.1. Fundamental Operations
 
 - [x] Print negative numbers.
-- [ ] Implement binary float representation (sign, mantissa, exponent).
 - [ ] Print float numbers.
-- [ ] Implement integer-to-floating-point conversion.
-- [ ] Implement float-to-integer conversion.
-- [ ] Implement float addition.
-- [ ] Implement float subtraction.
-- [ ] Implement float multiplication.
-- [ ] Implement floating division.
-- [ ] Implement rounding.
-- [ ] Handle division by zero and special values.
 
 ###### 1.2. Mathematical Functions
 
